@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://travelzigo.com/sitemap.xml
+
+# Crawl-delay for bots
+Crawl-delay: 10
+
+# Block access to internal/dev paths
+Disallow: /src/
+Disallow: /*.json$
